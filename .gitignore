@@ -1,0 +1,33 @@
+# Abaikan seluruh berkas pengerjaan lokal, instruksi Dicoding, evidence pack, dan hasil referensi
+instruksi/
+referensi-agent/
+submission-saya/
+private-keys/
+evidence-pack/
+bukti-vm/
+
+# Jangan pernah mengunggah kunci privat, detail soal, resource evidence pack, atau arsip submission
+*.key
+privat-*.pem
+*.zip
+*.pcapng
+*.pkt
+*.dat
+*.log
+*.sh
+*.pdf
+*.xlsx
+*.docx
+*.html
+*_files/
+lab/
+log/
+lynis-wms/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
