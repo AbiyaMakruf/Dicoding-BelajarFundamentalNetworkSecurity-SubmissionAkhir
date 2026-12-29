@@ -1,22 +1,19 @@
 # Abaikan seluruh berkas pengerjaan lokal, instruksi Dicoding, evidence pack, dan hasil referensi
 instruksi/
 referensi-agent/
-submission-saya/
+submission-saya/*
+!submission-saya/submission/
 private-keys/
 evidence-pack/
-bukti-vm/
 
-# Jangan pernah mengunggah kunci privat, detail soal, resource evidence pack, atau arsip submission
+# Jangan pernah mengunggah kunci privat, detail soal, resource evidence pack, atau arsip ZIP
 *.key
 privat-*.pem
 *.zip
 *.pcapng
-*.pkt
 *.dat
 *.log
 *.sh
-*.pdf
-*.xlsx
 *.docx
 *.html
 *_files/
